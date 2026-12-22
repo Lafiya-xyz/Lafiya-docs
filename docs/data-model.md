@@ -52,7 +52,9 @@ A responder's client re-hashes the emergency subset it just fetched and
 checks it against `record_hash` for the matching `attester` on-chain — that
 match is what produces the "verified" indicator. See
 [ADR 0002](adr/0002-off-chain-data-on-chain-attestation.md) for why only a
-hash is ever published.
+hash is ever published, and
+[ADR 0015](adr/0015-canonical-record-serialization-and-hashing.md) for the
+canonical serialization and SHA-256 hashing algorithm.
 
 ## Versioning
 

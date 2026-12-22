@@ -31,3 +31,4 @@ instead.
 | [0005](0005-usdc-for-chw-incentives.md) | USDC on Stellar for CHW incentives |
 | [0006](0006-verification-key-management.md) | Attester key management |
 | [0007](0007-patient-account-recovery.md) | Patient account-recovery mechanism |
+| [0015](0015-canonical-record-serialization-and-hashing.md) | Canonical record serialization and hashing algorithm |
